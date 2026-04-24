@@ -1,0 +1,11 @@
+{
+  "name": "GeoIdentify: Detektor Batuan AI",
+  "description": "Aplikasi edukatif bertenaga AI untuk mengidentifikasi dan mempelajari jenis batuan beku, sedimen, dan metamorf.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Vision Identification",
+    "Geological Education"
+  ]
+}
